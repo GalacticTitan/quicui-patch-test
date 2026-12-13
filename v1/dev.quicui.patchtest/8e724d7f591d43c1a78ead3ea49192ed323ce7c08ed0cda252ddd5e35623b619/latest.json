@@ -1,10 +1,10 @@
 {
   "format": 1,
   "release_hash": "8e724d7f591d43c1a78ead3ea49192ed323ce7c08ed0cda252ddd5e35623b619",
-  "patch_number": 1,
-  "patch_hash": "221f83d5a9c08c02ae37eb416651e5fb5db47d8c11ee79bd821733392902cf1c",
-  "diff_hash": "adbf188b3b132dbac393aab3d9defabd467c6c7abfb57b06caae0bfbc4d5cf29",
-  "diff_size": 646208,
-  "signature": "5379c75d562a6e652c6b180d13ac8bb603520d8b3dee95838fdd95bd5f7a02c233624f0aed987f311b4b2dabb795e9ecbc9bdca1e8cba02d86b92752a4cea70f",
-  "license_signature": "c91cbd04d7767635cb11c6d9ee798031aae0f5fc7f98c943fd736b5517a1bc080b7eb52c33d689e16920c0872fdb2b8f4e361233d29251162ddd2cbff22fa40f"
+  "patch_number": 2,
+  "patch_hash": "ecf6dcbc06fde45c08c4aee12cf832668ae5dd3845a803f37bf968bb3786c7cb",
+  "diff_hash": "65b616c6ac2cc80e78c337b8e5861b6c17a177db23ce08f311bf4f0d3813cf9a",
+  "diff_size": 667470,
+  "signature": "3b221807e2307e6b8242b72f04b0421630bd3fe598cd0ee6cbe93c213e960fd7c9dba8ec24886c52cf6181b61f3f506e9b5e96231aafd2df8408106c4e075904",
+  "license_signature": "9d2317901bfa074164214959b4177cccc36f3e8bd16d23178385051cb406729fc9217479b1ecca251702459ce4c93ab1e590844e1bbdfbbab9596b05cf708404"
 }
